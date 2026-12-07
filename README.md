@@ -1,6 +1,6 @@
 # Bing Wallpaper
-**2026-12-06:** 童话般的全景  
-![](https://cn.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_UHD.jpg&w=1000)[俯瞰多瑙河的渔人堡，布达佩斯，匈牙利 (© ZoltanGabor/Getty Images)](https://cn.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=2560&h=1440&rs=1&c=4)
+**2026-12-07:** 冬日的静谧雪境  
+![](https://cn.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_UHD.jpg&w=1000)[喀纳斯冬日雪景，新疆，中国 (© HuanPhoto/Shutterstock)](https://cn.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=2560&h=1440&rs=1&c=4)
   
 # About
 **1) Download bing wallpaper**  
