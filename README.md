@@ -1,6 +1,6 @@
 # Bing Wallpaper
-**2026-12-12:** 礼赞节日宠儿  
-![](https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_UHD.jpg&w=1000)[一品红植株 (© egiadone/Getty Images)](https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=2560&h=1440&rs=1&c=4)
+**2026-12-13:** 身形虽小，强健坚韧  
+![](https://cn.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_UHD.jpg&w=1000)[夕阳下的冰岛马 (© Jude Limage/Getty Images)](https://cn.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=2560&h=1440&rs=1&c=4)
   
 # About
 **1) Download bing wallpaper**  
