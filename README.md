@@ -1,6 +1,6 @@
 # Bing Wallpaper
-**2026-12-13:** 身形虽小，强健坚韧  
-![](https://cn.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_UHD.jpg&w=1000)[夕阳下的冰岛马 (© Jude Limage/Getty Images)](https://cn.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=2560&h=1440&rs=1&c=4)
+**2026-12-14:** 观鸟爱好者，集合！  
+![](https://cn.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_UHD.jpg&w=1000)[暴风雪中栖息在桤木上的白腰朱顶雀，纽约，美国 (© Marie Read/Minden Pictures)](https://cn.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=2560&h=1440&rs=1&c=4)
   
 # About
 **1) Download bing wallpaper**  
