@@ -1,6 +1,6 @@
 # Bing Wallpaper
-**2026-12-17:** 沿途皆是风景  
-![](https://cn.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_UHD.jpg&w=1000)[第一只见川桥梁，福岛县，日本 (© iStock/Getty Images Plus)](https://cn.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=2560&h=1440&rs=1&c=4)
+**2026-12-18:** 灵感闪耀的光芒  
+![](https://cn.bing.com/th?id=OHR.PortoVenere_ZH-CN2256584154_UHD.jpg&w=1000)[韦内雷港，拉斯佩齐亚，意大利 (© Sean Pavone/Getty Images)](https://cn.bing.com/th?id=OHR.PortoVenere_ZH-CN2256584154_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=2560&h=1440&rs=1&c=4)
   
 # About
 **1) Download bing wallpaper**  
