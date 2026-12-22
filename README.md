@@ -1,6 +1,6 @@
 # Bing Wallpaper
-**2026-12-21:** 班夫的美景  
-![](https://cn.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_UHD.jpg&w=1000)[梦莲湖，班夫国家公园，加拿大 (© sara_winter/Getty Images)](https://cn.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=2560&h=1440&rs=1&c=4)
+**2026-12-22:** 最长之夜的金色光芒  
+![](https://cn.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_UHD.jpg&w=1000)[七孔桥，昆明湖，颐和园，北京，中国 (© bingdian/Getty Images)](https://cn.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=2560&h=1440&rs=1&c=4)
   
 # About
 **1) Download bing wallpaper**  
