@@ -1,6 +1,6 @@
 # Bing Wallpaper
-**2026-12-23:** 披上璀璨灯饰  
-![](https://cn.bing.com/th?id=OHR.EdinburghHoliday_ZH-CN6209444620_UHD.jpg&w=1000)[穹顶餐厅，爱丁堡，苏格兰 (© Chris Mitchell Photography/Getty Images)](https://cn.bing.com/th?id=OHR.EdinburghHoliday_ZH-CN6209444620_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=2560&h=1440&rs=1&c=4)
+**2026-12-24:** 圣诞节前夜  
+![](https://cn.bing.com/th?id=OHR.SantaStockings_ZH-CN9883648008_UHD.jpg&w=1000)[圣诞集市上的雪花球，萨尔茨堡，奥地利 (© George Pachantouris/Getty Images)](https://cn.bing.com/th?id=OHR.SantaStockings_ZH-CN9883648008_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=2560&h=1440&rs=1&c=4)
   
 # About
 **1) Download bing wallpaper**  
