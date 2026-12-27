@@ -1,6 +1,6 @@
 # Bing Wallpaper
-**2026-12-26:** 去户外透透气  
-![](https://cn.bing.com/th?id=OHR.DerbyshireSnow_ZH-CN5725497492_UHD.jpg&w=1000)[峰区国家公园，德比郡，英格兰 (© Pete Rowbottom/Getty Images)](https://cn.bing.com/th?id=OHR.DerbyshireSnow_ZH-CN5725497492_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=2560&h=1440&rs=1&c=4)
+**2026-12-27:** 冰山诞生的地方  
+![](https://cn.bing.com/th?id=OHR.GreenlandAurora_ZH-CN4310467098_UHD.jpg&w=1000)[北极光，伊卢利萨特上空，格陵兰岛 (© nevereverro/Getty Images)](https://cn.bing.com/th?id=OHR.GreenlandAurora_ZH-CN4310467098_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=2560&h=1440&rs=1&c=4)
   
 # About
 **1) Download bing wallpaper**  
