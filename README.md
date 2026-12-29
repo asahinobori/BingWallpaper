@@ -1,6 +1,6 @@
 # Bing Wallpaper
-**2026-12-28:** 砂岩上的雕刻  
-![](https://cn.bing.com/th?id=OHR.GwaliorTemple_ZH-CN4486212672_UHD.jpg&w=1000)[萨斯巴胡神庙，瓜廖尔堡，中央邦，印度 (© ImagesofIndia/Shutterstock)](https://cn.bing.com/th?id=OHR.GwaliorTemple_ZH-CN4486212672_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=2560&h=1440&rs=1&c=4)
+**2026-12-29:** 初尝巧克力山  
+![](https://cn.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_UHD.jpg&w=1000)[巧克力山，薄荷岛，菲律宾 (© Maciej Rutkowski/Getty Images)](https://cn.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=2560&h=1440&rs=1&c=4)
   
 # About
 **1) Download bing wallpaper**  
