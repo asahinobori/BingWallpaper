@@ -1,6 +1,6 @@
 # Bing Wallpaper
-**2026-12-30:** 云端堡垒  
-![](https://cn.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_UHD.jpg&w=1000)[卡拉肖堡，阿布鲁佐大区，意大利 (© Robert Harding/Adobe Stock)](https://cn.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=2560&h=1440&rs=1&c=4)
+**2026-12-31:** 再见，2026！  
+![](https://cn.bing.com/th?id=OHR.LondonNYE_ZH-CN5407461757_UHD.jpg&w=1000)[跨年夜午夜的大本钟，伦敦，英格兰 (© oversnap/Getty Images)](https://cn.bing.com/th?id=OHR.LondonNYE_ZH-CN5407461757_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=2560&h=1440&rs=1&c=4)
   
 # About
 **1) Download bing wallpaper**  
